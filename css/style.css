@@ -603,22 +603,24 @@ main, .foot {
   width: 140px;
   height: auto;
 }
+.grid.team {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.grid.team .card {
+  flex: 1 1 260px;
+  max-width: 300px;
+}
 .team .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   text-align: center;
-  padding: 0 0 18px;
-  overflow: hidden;
+  padding: 24px 20px;
 }
-.team img {
-  width: 100%;
-  height: 240px;
-  object-fit: cover;
-  display: block;
-  margin-bottom: 12px;
-  background: #ede4d8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' fill='%23a17277' viewBox='0 0 16 16'%3E%3Cpath d='M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z'/%3E%3C/svg%3E") no-repeat center center;
-  transition: transform 0.3s ease;
-}
-.team .card:hover img {
-  transform: scale(1.03);
+.team .card h4 {
+  margin-top: 0;
 }
 
 /* ============================================================
@@ -641,12 +643,12 @@ main, .foot {
 .fig img {
   border-radius: 6px;
   cursor: zoom-in;
-  min-height: 200px;
   background: #f6efe7 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='%23b58085' viewBox='0 0 16 16'%3E%3Cpath d='M6.002 5.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z'/%3E%3Cpath d='M2.002 1a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2h-12zm12 1a1 1 0 0 1 1 1v6.5l-3.777-1.947a.5.5 0 0 0-.577.093l-3.71 3.71-2.66-1.772a.5.5 0 0 0-.63.062L1.002 12V3a1 1 0 0 1 1-1h12z'/%3E%3C/svg%3E") no-repeat center center;
   transition: opacity 0.2s ease;
   display: inline-block;
   width: 100%;
   max-width: 1000px;
+  height: auto;
 }
 .fig img:hover {
   opacity: 0.96;

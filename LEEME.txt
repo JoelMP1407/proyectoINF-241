@@ -5,9 +5,8 @@ Abrir la carpeta en Visual Studio Code. Para verlo: extension "Live Server" > cl
 
 - css/style.css  : colores y estilos (variables en :root al inicio)
 - js/main.js     : menu hamburguesa en celular
-- img/           : imagenes (ver IMAGENES.txt)
+- img/           : imagenes del sitio (ver imagenes pendientes en IMAGENES.txt)
 - Cada pagina es un .html. El menu esta repetido en cada una: si cambian el menu, copien el cambio en todas.
-- Texto con fondo amarillo [RELLENAR: ...]: reemplazar y quitar el <span class="fill"> al terminar.
-- Videos: cambiar ID_DEL_VIDEO por el ID del video de YouTube.
+- videos.html    : incluye los videos explicativos del DFD y del diagrama de clases en YouTube.
 
 Para publicar en linea (entrega 08-12-2026): GitHub Pages o Netlify (arrastrar la carpeta).

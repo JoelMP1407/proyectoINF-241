@@ -40,7 +40,6 @@
             <li><a href="casos-de-uso.html">Casos de uso</a></li>
             <li><a href="diagrama-de-clases.html">Diagrama de clases</a></li>
             <li><a href="diagrama-de-secuencia.html">Diagrama de secuencia</a></li>
-            <li><a href="diagrama-de-comunicacion.html">Diagrama de comunicación</a></li>
           </ul>
         </li>
         <li><a href="videos.html">Videos</a></li>
@@ -73,7 +72,7 @@
         </ol>
       </aside>
 
-      <div>
+      <div style="min-width:0">
 
         <section class="sec" id="introduccion">
           <h3>1. Introducción</h3>
@@ -85,7 +84,11 @@
           <h4>Del gimnasio</h4>
           <p>Bratva Fitness es un centro de entrenamiento enfocado exclusivamente en el área de pesas y musculación. Aunque la marca cuenta con 15 años de experiencia en el rubro del acondicionamiento físico, hace aproximadamente tres meses inauguró su actual sucursal ubicada en Chasquipampa (Av. Defensores del Chaco, entre calles 51 y 52). A lo largo de su trayectoria, el control administrativo se ha manejado de forma empírica y manual, dependiendo de la confianza hacia los clientes, lo que actualmente representa una limitante operativa frente al aumento de usuarios.</p>
           <h4>De sistemas similares</h4>
-          <p><span class="fill">[RELLENAR: Busca en internet 2 o 3 tesis o proyectos de grado sobre "sistemas web para gimnasios", pon el título y el autor]</span></p>
+          <ul>
+            <li><strong>Yahuasi Apaza, Estanislao (2020)</strong> — <em>Sistema de Información Web de Control Administrativo (Caso: Gimnasio Winner)</em>, proyecto de grado de la Carrera de Ingeniería de Sistemas, Universidad Pública de El Alto (UPEA), Bolivia (<a href="http://repositorio.upea.bo/jspui/handle/123456789/183" target="_blank" rel="noopener">repositorio UPEA</a>). Aporta un enfoque directo para sustituir el manejo manual de registros por una plataforma web centralizada de control administrativo, clientes y servicios, problemática equivalente a la de Bratva Fitness.</li>
+            <li><strong>Sandoval Moreno, Peter Wagner (2020)</strong> — <em>Implementación de un sistema web para la gestión del proceso de ventas del gimnasio Sport Center Gym - Nuevo Chimbote; 2018</em>, tesis de pregrado, Universidad Católica Los Ángeles de Chimbote (ULADECH), Perú (<a href="https://hdl.handle.net/20.500.13032/18297" target="_blank" rel="noopener">repositorio ULADECH</a>). Se asemeja en la automatización del cobro de membresías, registro de socios y control de ventas en recepción para reducir demoras y errores humanos.</li>
+            <li><strong>Mier Cadena, Camila Alejandra (2024)</strong> — <em>Desarrollo de un sistema web de gestión de base de datos de tipo gerencial para optimización financiera de gimnasios</em>, trabajo de titulación, Escuela Politécnica Nacional (EPN), Ecuador (<a href="https://bibdigital.epn.edu.ec/handle/15000/25518" target="_blank" rel="noopener">repositorio EPN</a>). Aporta la integración entre la activación de membresías, el control administrativo y la generación de reportes financieros para respaldar decisiones de crecimiento.</li>
+          </ul>
         </section>
 
         <section class="sec" id="planteamiento">
@@ -96,7 +99,7 @@
         <section class="sec" id="arbol">
           <h3>4. Árbol de problemas</h3>
           <figure class="fig">
-            <img class="" src="img/arbol-de-problemas.png" alt="Árbol de problemas: problema central, causas abajo y efectos arriba" width="1100" height="700">
+            <img class="" src="img/arbol-de-problemas.png" alt="Árbol de problemas: problema central, causas abajo y efectos arriba" width="2760" height="3240">
             <figcaption>
               Figura 1: Árbol de problemas. Elaboración propia con draw.io.
             </figcaption>
@@ -140,6 +143,7 @@
 
         <section class="sec" id="planificacion">
           <h3>8. Planificación de actividades</h3>
+          <div style="overflow-x:auto">
           <table>
             <tr>
               <th>Fase</th>
@@ -149,36 +153,189 @@
               <th>Responsable</th>
             </tr>
             <tr>
-              <td>1</td>
-              <td>Generalidades y marco teórico</td>
+              <th colspan="5">Fase 1 — Generalidades y marco teórico (15-10-2026 a 29-10-2026)</th>
+            </tr>
+            <tr>
+              <td>1.1</td>
+              <td>Entrevistas y observación directa del registro manual en el gimnasio</td>
               <td>15-10-2026</td>
+              <td>19-10-2026</td>
+              <td>Suñagua Leonardini Carlos Enrique</td>
+            </tr>
+            <tr>
+              <td>1.2</td>
+              <td>Planteamiento del problema y árbol de problemas</td>
+              <td>20-10-2026</td>
+              <td>23-10-2026</td>
+              <td>Mamani Lucero Sunny Maya</td>
+            </tr>
+            <tr>
+              <td>1.3</td>
+              <td>Formulación del problema, objetivos y alcances</td>
+              <td>20-10-2026</td>
+              <td>25-10-2026</td>
+              <td>Mamani Cruz Juan Andre</td>
+            </tr>
+            <tr>
+              <td>1.4</td>
+              <td>Búsqueda de antecedentes de sistemas similares y definiciones</td>
+              <td>15-10-2026</td>
+              <td>26-10-2026</td>
+              <td>Mollericona Paco Joel Francisco</td>
+            </tr>
+            <tr>
+              <td>1.5</td>
+              <td>Planificación de actividades y diagrama de Gantt</td>
+              <td>24-10-2026</td>
               <td>29-10-2026</td>
-              <td><span class="fill">[RELLENAR: Nombre del integrante]</span></td>
+              <td>Arze Cachi Kevin Fabrizio</td>
             </tr>
             <tr>
-              <td>2</td>
-              <td>Análisis y diseño estructurado</td>
+              <td>1.6</td>
+              <td>Redacción del marco teórico y referencias APA</td>
+              <td>26-10-2026</td>
+              <td>29-10-2026</td>
+              <td>Mollericona Paco Joel Francisco</td>
+            </tr>
+            <tr>
+              <th colspan="5">Fase 2 — Análisis y diseño estructurado (30-10-2026 a 15-11-2026)</th>
+            </tr>
+            <tr>
+              <td>2.1</td>
+              <td>Modelo ambiental (diagrama de contexto)</td>
               <td>30-10-2026</td>
+              <td>02-11-2026</td>
+              <td>Arze Cachi Kevin Fabrizio</td>
+            </tr>
+            <tr>
+              <td>2.2</td>
+              <td>DFD nivel 0 y nivel 1</td>
+              <td>03-11-2026</td>
+              <td>08-11-2026</td>
+              <td>Arze Cachi Kevin Fabrizio</td>
+            </tr>
+            <tr>
+              <td>2.3</td>
+              <td>DFD nivel 2 (explosión del proceso Registrar Pago y Caja)</td>
+              <td>07-11-2026</td>
+              <td>10-11-2026</td>
+              <td>Suñagua Leonardini Carlos Enrique</td>
+            </tr>
+            <tr>
+              <td>2.4</td>
+              <td>Diccionario de datos</td>
+              <td>03-11-2026</td>
+              <td>10-11-2026</td>
+              <td>Mamani Cruz Juan Andre</td>
+            </tr>
+            <tr>
+              <td>2.5</td>
+              <td>Modelo entidad-relación</td>
+              <td>08-11-2026</td>
+              <td>13-11-2026</td>
+              <td>Mamani Cruz Juan Andre</td>
+            </tr>
+            <tr>
+              <td>2.6</td>
+              <td>Revisión de consistencia entre DFD, diccionario y DER</td>
+              <td>12-11-2026</td>
               <td>15-11-2026</td>
-              <td><span class="fill">[RELLENAR: Nombre del integrante]</span></td>
+              <td>Mollericona Paco Joel Francisco</td>
             </tr>
             <tr>
-              <td>3</td>
-              <td>Análisis y diseño orientado a objetos</td>
+              <td>2.7</td>
+              <td>Publicación de las páginas de análisis estructurado en el sitio</td>
+              <td>09-11-2026</td>
+              <td>15-11-2026</td>
+              <td>Mamani Lucero Sunny Maya</td>
+            </tr>
+            <tr>
+              <th colspan="5">Fase 3 — Análisis y diseño orientado a objetos (16-11-2026 a 01-12-2026)</th>
+            </tr>
+            <tr>
+              <td>3.1</td>
+              <td>Introducción al paradigma orientado a objetos y descripción de UML</td>
               <td>16-11-2026</td>
-              <td>01-12-2026</td>
-              <td><span class="fill">[RELLENAR: Nombre del integrante]</span></td>
+              <td>20-11-2026</td>
+              <td>Mollericona Paco Joel Francisco</td>
             </tr>
             <tr>
-              <td>4</td>
-              <td>Entrega impresa y defensa</td>
+              <td>3.2</td>
+              <td>Diagrama de casos de uso y especificaciones</td>
+              <td>16-11-2026</td>
+              <td>21-11-2026</td>
+              <td>Mamani Lucero Sunny Maya</td>
+            </tr>
+            <tr>
+              <td>3.3</td>
+              <td>Diagrama de clases</td>
+              <td>20-11-2026</td>
+              <td>25-11-2026</td>
+              <td>Mamani Lucero Sunny Maya</td>
+            </tr>
+            <tr>
+              <td>3.4</td>
+              <td>Diagrama de secuencia (Registrar pago de membresía)</td>
+              <td>22-11-2026</td>
+              <td>28-11-2026</td>
+              <td>Suñagua Leonardini Carlos Enrique</td>
+            </tr>
+            <tr>
+              <td>3.5</td>
+              <td>Verificación de consistencia entre clases, DER y diccionario de datos</td>
+              <td>24-11-2026</td>
+              <td>28-11-2026</td>
+              <td>Mamani Cruz Juan Andre</td>
+            </tr>
+            <tr>
+              <td>3.6</td>
+              <td>Grabación y edición de los videos explicativos (DFD y diagrama de clases)</td>
+              <td>26-11-2026</td>
+              <td>01-12-2026</td>
+              <td>Arze Cachi Kevin Fabrizio</td>
+            </tr>
+            <tr>
+              <th colspan="5">Fase 4 — Entrega impresa y defensa (02-12-2026 a 08-12-2026)</th>
+            </tr>
+            <tr>
+              <td>4.1</td>
+              <td>Revisión final del contenido y correcciones</td>
               <td>02-12-2026</td>
+              <td>04-12-2026</td>
+              <td>Todos</td>
+            </tr>
+            <tr>
+              <td>4.2</td>
+              <td>Publicación del sitio en línea y prueba de enlaces</td>
+              <td>03-12-2026</td>
+              <td>05-12-2026</td>
+              <td>Suñagua Leonardini Carlos Enrique</td>
+            </tr>
+            <tr>
+              <td>4.3</td>
+              <td>Impresión y encuadernado del informe</td>
+              <td>05-12-2026</td>
+              <td>07-12-2026</td>
+              <td>Mamani Lucero Sunny Maya, Mamani Cruz Juan Andre</td>
+            </tr>
+            <tr>
+              <td>4.4</td>
+              <td>Ensayo de la defensa</td>
+              <td>06-12-2026</td>
+              <td>07-12-2026</td>
+              <td>Todos</td>
+            </tr>
+            <tr>
+              <td>4.5</td>
+              <td>Defensa</td>
+              <td>08-12-2026</td>
               <td>08-12-2026</td>
               <td>Todos</td>
             </tr>
           </table>
+          </div>
           <figure class="fig">
-            <img class="" src="img/gantt.png" alt="Diagrama de Gantt con las 4 fases hasta el 08-12-2026" width="1100" height="500">
+            <img class="" src="img/gantt.png" alt="Diagrama de Gantt con las actividades por fase y responsable entre 15-10-2026 y 08-12-2026" width="7640" height="1340">
             <figcaption>
               Figura 2: Diagrama de Gantt. Elaboración propia.
             </figcaption>
@@ -190,26 +347,35 @@
           <div class="grid">
             <div class="card">
               <h4>Sistema</h4>
-              <p><span class="fill">[RELLENAR: definición de libro, ej: Conjunto de elementos que interactúan entre sí...]</span></p>
+              <p>Conjunto de componentes y subsistemas interrelacionados que trabajan de manera coordinada para transformar entradas en salidas y alcanzar un propósito común dentro de un entorno (Kendall &amp; Kendall, 2011). En Bratva Fitness articula socios, recepción, cobros y reportes.</p>
             </div>
             <div class="card">
               <h4>Análisis estructurado</h4>
-              <p><span class="fill">[RELLENAR: método para modelar procesos usando DFD y diccionarios]</span></p>
+              <p>Método de análisis que modela un sistema desde la perspectiva de sus procesos y del flujo de datos entre entidades y almacenes, empleando herramientas como el diagrama de contexto, los DFD y el diccionario de datos (Yourdon, 1993).</p>
             </div>
             <div class="card">
               <h4>Orientación a objetos</h4>
-              <p><span class="fill">[RELLENAR: paradigma basado en clases y objetos con herencia]</span></p>
+              <p>Paradigma de ingeniería de software que concibe el sistema como un conjunto de objetos que encapsulan atributos y operaciones, organizados en clases que colaboran mediante mensajes y relaciones de asociación o herencia (Sommerville, 2011).</p>
             </div>
             <div class="card">
               <h4>UML</h4>
-              <p><span class="fill">[RELLENAR: Lenguaje Unificado de Modelado estándar para visualizar software]</span></p>
+              <p>El Lenguaje Unificado de Modelado es una notación gráfica estándar diseñada para especificar, visualizar, construir y documentar los artefactos estructurales y de comportamiento de sistemas orientados a objetos (Booch et al., 2006; ISO/IEC, 2005).</p>
             </div>
           </div>
         </section>
 
-        <section class="sec" id="referencias">
+        <section class="sec" id="referencias" style="overflow-wrap:anywhere">
           <h3>10. Referencias</h3>
-          <p><span class="fill">[RELLENAR: bibliografía en formato APA de los libros o sitios que usaron para las definiciones]</span></p>
+          <ul>
+            <li>Booch, G., Rumbaugh, J., &amp; Jacobson, I. (2006). <em>El lenguaje unificado de modelado: guía del usuario</em> (2.ª ed.). Pearson Addison-Wesley.</li>
+            <li>International Organization for Standardization &amp; International Electrotechnical Commission. (2005). <em>Information technology — Open Distributed Processing — Unified Modeling Language (UML) Version 1.4.2</em> (ISO/IEC 19501:2005).</li>
+            <li>Kendall, K. E., &amp; Kendall, J. E. (2011). <em>Análisis y diseño de sistemas</em> (8.ª ed.). Pearson Educación.</li>
+            <li>Mier Cadena, C. A. (2024). <em>Desarrollo de un sistema web de gestión de base de datos de tipo gerencial para optimización financiera de gimnasios</em> [Trabajo de titulación, Escuela Politécnica Nacional]. Repositorio Digital EPN. <a href="https://bibdigital.epn.edu.ec/handle/15000/25518" target="_blank" rel="noopener">https://bibdigital.epn.edu.ec/handle/15000/25518</a></li>
+            <li>Sandoval Moreno, P. W. (2020). <em>Implementación de un sistema web para la gestión del proceso de ventas del gimnasio Sport Center Gym - Nuevo Chimbote; 2018</em> [Tesis de pregrado, Universidad Católica Los Ángeles de Chimbote]. Repositorio Institucional ULADECH. <a href="https://hdl.handle.net/20.500.13032/18297" target="_blank" rel="noopener">https://hdl.handle.net/20.500.13032/18297</a></li>
+            <li>Sommerville, I. (2011). <em>Ingeniería del software</em> (9.ª ed.). Pearson Educación.</li>
+            <li>Yahuasi Apaza, E. (2020). <em>Sistema de Información Web de Control Administrativo (Caso: Gimnasio Winner)</em> [Proyecto de grado, Universidad Pública de El Alto]. Repositorio Institucional UPEA. <a href="http://repositorio.upea.bo/jspui/handle/123456789/183" target="_blank" rel="noopener">http://repositorio.upea.bo/jspui/handle/123456789/183</a></li>
+            <li>Yourdon, E. (1993). <em>Análisis estructurado moderno</em>. Prentice-Hall Hispanoamericana.</li>
+          </ul>
         </section>
 
       </div>
